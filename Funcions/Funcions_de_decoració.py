@@ -67,3 +67,4 @@ print(subrralla("Text subratllat"))
 
 print(negreta(blau("Text blau i en negreta")))
 print(estil(color("Text vermell i cursiva", "vermell"), "cursiva"))
+
